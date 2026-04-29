@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar-se</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="register-container" style="display:none;">
+    <h2>Cadastro</h2>
+
+    <div class="campo">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" placeholder="Digite seu nome">
+    </div>
+
+    <div class="campo">
+        <label for="email">E-mail</label>
+        <input type="text" id="email" placeholder="Digite seu email">
+    </div>
+
+    <div class="campo">
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" placeholder="Digite sua senha">
+    </div>
+
+    <div class="campo">
+        <label for="confirmarSenha">Confirmar Senha</label>
+        <input type="password" id="confirmarSenha" placeholder="Confirme sua senha">
+    </div>
+
+    <!-- NOVOS CAMPOS -->
+
+    <!-- 1. Telefone -->
+    <div class="campo">
+        <label for="telefone">Telefone</label>
+        <input type="text" id="telefone" placeholder="(00) 00000-0000">
+    </div>
+
+    <!-- 2. Data de nascimento -->
+    <div class="campo">
+        <label for="dataNascimento">Data de Nascimento</label>
+        <input type="date" id="dataNascimento">
+    </div>
+
+    <!-- 3. Combobox (Select) -->
+    <div class="campo select">
+        <label for="estado">Estado</label>
+        <select id="estado">
+            <option value="">Selecione</option>
+            <option value="sp">São Paulo</option>
+            <option value="rj">Rio de Janeiro</option>
+            <option value="mg">Minas Gerais</option>
+        </select>
+    </div>
+
+    <!-- 4. Radio Button -->
+    <div class="campo">
+        <label>Gênero</label><br>
+        <input type="radio" name="genero" value="masculino"> Masculino
+        <input type="radio" name="genero" value="feminino"> Feminino
+        <input type="radio" name="genero" value="outro"> Outro
+    </div>
+    
+    <button id="btnCadastrar">Cadastrar</button>
+
+    <button type="button" id="btnVoltarLogin">Voltar ao login</button>
+
+    <p class="mensagem" id="mensagem"></p>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="registrar.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="dashboard">
+  
+    <aside class="sidebar">
+      <h2>Painel</h2>
+      <ul>
+        <li class="ativo" data-pagina="home">Home</li>
+        <li data-pagina="perfil">Perfil</li>
+        <li data-pagina="mensagens">Mensagens</li>
+        <li>Configurações</li>
+        <li>Sair</li>
+      </ul>
+    </aside>
+
+    <main class="conteudo">
+      
+      <section id="homeSection" class="conteudo-pagina">
+
+        <header class="topo">
+          <div>
+            <h1>Bem-vinda, Carla Torres</h1>
+            <p>Resumo da sua conta</p>
+          </div>
+          <div class="mini-perfil">
+            <img src="imagens/pooh.jpg" alt="foto-perfil">
+            <span>Carla</span>
+          </div>
+        </header>
+
+        <section class="cards">
+          <div class="card">
+            <h3>Projetos</h3>
+            <p>8 ativos</p>     
+          </div>
+
+          <div class="card">
+            <h3>Mensagem</h3>
+            <p>12 novas</p>
+          </div>
+      
+          <div class="card">
+            <h3>Tarefas</h3>
+            <p>5 pendentes</p>
+          </div>
+        </section>
+      
+      </section>
+
+      <section id="perfilSection" class="conteudo-pagina">
+
+        <header class="topo">
+          <div>
+          <h1>Perfil do Usuário</h1>
+          <p>Informações completas da conta</p>
+        </div>
+        </header>
+
+        <div class="perfil-usuario-pagina">
+          <div class="perfil-box">
+            <img src="imagens/pooh.jpg" alt="Foto do usuário">
+
+            <div class="info-perfil">
+              <p><strong>Nome:</strong> Carla Torres</p>
+              <p><strong>Email: </strong> carla@gmail.com</p>
+              <p><strong>Curso:</strong> Habilidade Profissional Tecnico em Informatica</p>
+              <p><strong>Status:</strong>Ativo</p>
+              <p><strong>Cidade:</strong>Bebedouro</p>
+              <p><strong>Função:</strong>Usuário do sistema</p>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+      <section id="mensagensSection" class="conteudo-pagina">
+
+        <header class="topo">
+          <div>
+            <h1>Mensagens</h1>
+            <p>Veja suas mensagens recebidas</p>
+          </div>
+        </header>
+    
+        <div class="mensagens-box">
+          <h2>Caixa de Entrada</h2>
+      
+          <div class="mensagem-item">
+            <h3>Suporte do Sistema</h3>
+            <p>Seu cadastro foi atualizado com sucesso.</p>
+          </div>
+    
+          <div class="mensagem-item">
+            <h3>Adiministrador</h3>
+            <p>Uma nova foi adicionada ao seu painel.</p>
+          </div>
+      
+          <div class="mensagem-item">
+            <h3>Equipe</h3>
+            <p>Reunião marcada para amanhã ás 09:00.</p>
+          </div>
+    
+          <div class="mensagem-item">
+            <h3>Financeiro</h3>
+            <p>Seu relatório mensal já está disponível.</p>
+          </div>
+        </div>
+
+      </section>
+    
+    </main>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script> 
+</body>
+</html>
